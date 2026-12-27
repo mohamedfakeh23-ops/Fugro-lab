@@ -1,0 +1,1359 @@
+{
+ "generated": "2026-12-26",
+ "source": "29 PDF mix designs sent by Mohamed in the app chat on 26/12/2026 (m01-m30 mapping; m16 second copy not received)",
+ "note": "One file (Reliance c45 cem I 420&430) holds two designs, so 30 files give 31 mixes.",
+ "stations": [
+  {
+   "station": "Green Mix",
+   "station_name_on_document": "GREEN CONCRETE COMPANY (letterhead)",
+   "notes": "All carry mix reference GCC/EGY/QCD/MD4/000. No date and no batch-plant field on the design. Consultant: TBA on some, Hill International on others.",
+   "mixes": [
+    {
+     "name": "250/310 CEM III",
+     "file": "250-310 CEM III.pdf",
+     "original_filename": "250-310 CEM III.pdf",
+     "mix_code": null,
+     "date": null,
+     "date_as_written": null,
+     "project": "Construction works for the basement (AREA 2)",
+     "client": "JV OF CCC & Rowad",
+     "consultant": "TBA",
+     "location": "Wadi Yemm - Ras El Hekma",
+     "batch_plant": null,
+     "mix_reference": "GCC/EGY/QCD/MD4/000",
+     "grade_kg_cm2": 250,
+     "application": "S.O.G",
+     "slump": "200±25 mm",
+     "cement_type": "CEM III",
+     "cement_kg": 310,
+     "silica_fume_kg": 0,
+     "water_free_kg": 139,
+     "water_total_kg": 167,
+     "w_c": 0.45,
+     "agg_20mm_kg": 615,
+     "agg_14mm_kg": 504,
+     "natural_sand_kg": 815,
+     "crushed_sand_kg": 0,
+     "admixtures": [
+      {
+       "name": "Sikament RB 859",
+       "kg": "8±2"
+      }
+     ],
+     "total_kg": 2419,
+     "density_kg_m3": 2419,
+     "qc_manager": null,
+     "flags": [
+      "Same design, number for number, as the Uni Mix C250-310-CEMIII-SOG (310/615/504/815/139/167, Sikament 8, total 2419)."
+     ]
+    },
+    {
+     "name": "450/440 CEM III / Corrosion inhibitor /WP",
+     "file": "450-440 CEM III (CI 222) (WP).pdf",
+     "original_filename": "450-440 CEM III (CI 222) (WP).pdf",
+     "mix_code": null,
+     "date": null,
+     "date_as_written": null,
+     "project": "Construction works for the basement (AREA 2)",
+     "client": "JV OF CCC & Rowad",
+     "consultant": "TBA",
+     "location": "Wadi Yemm - Ras El Hekma",
+     "batch_plant": null,
+     "mix_reference": "GCC/EGY/QCD/MD4/000",
+     "grade_kg_cm2": 450,
+     "application": "R.C",
+     "slump": "200±25 mm",
+     "cement_type": "CEM III",
+     "cement_kg": 440,
+     "silica_fume_kg": 0,
+     "water_free_kg": 154,
+     "water_total_kg": 179,
+     "w_c": null,
+     "agg_20mm_kg": 442,
+     "agg_14mm_kg": 592,
+     "natural_sand_kg": 731,
+     "crushed_sand_kg": 0,
+     "admixtures": [
+      {
+       "name": "Sikament RB 859",
+       "kg": "8±2"
+      },
+      {
+       "name": "FerroGard CI 222",
+       "kg": "5"
+      },
+      {
+       "name": "Sika Control 1200 WT",
+       "kg": "5"
+      }
+     ],
+     "total_kg": 2406,
+     "density_kg_m3": 2406,
+     "qc_manager": null,
+     "flags": []
+    },
+    {
+     "name": "C45/410 OPC",
+     "file": "C45-410 OPC.pdf",
+     "original_filename": "C45-410 OPC.pdf",
+     "mix_code": null,
+     "date": null,
+     "date_as_written": null,
+     "project": "Construction Works for the basement",
+     "client": "JV of CCC & Rowad",
+     "consultant": "Hill International",
+     "location": "Ras Elhekma - Wadi Yam",
+     "batch_plant": null,
+     "mix_reference": "GCC/EGY/QCD/MD4/000",
+     "grade_kg_cm2": 450,
+     "application": "G3 Above Ground",
+     "slump": "17.5±2.5 cm",
+     "cement_type": "OPC",
+     "cement_kg": 410,
+     "silica_fume_kg": 0,
+     "water_free_kg": 150,
+     "water_total_kg": 176,
+     "w_c": null,
+     "agg_20mm_kg": 425,
+     "agg_14mm_kg": 625,
+     "natural_sand_kg": 735,
+     "crushed_sand_kg": 0,
+     "admixtures": [
+      {
+       "name": "Sikament RB 859",
+       "kg": "10±2"
+      }
+     ],
+     "total_kg": 2345,
+     "density_kg_m3": 2345,
+     "qc_manager": null,
+     "flags": []
+    },
+    {
+     "name": "C45/420 OPC",
+     "file": "C45-420 OPC.pdf",
+     "original_filename": "C45-420 OPC.pdf",
+     "mix_code": null,
+     "date": null,
+     "date_as_written": null,
+     "project": "Construction Works for the basement",
+     "client": "JV of CCC & Rowad",
+     "consultant": "Hill International",
+     "location": "Ras Elhekma - Wadi Yam",
+     "batch_plant": null,
+     "mix_reference": "GCC/EGY/QCD/MD4/000",
+     "grade_kg_cm2": 450,
+     "application": "G3 Above Ground",
+     "slump": "17.5±2.5 cm",
+     "cement_type": "OPC",
+     "cement_kg": 420,
+     "silica_fume_kg": 0,
+     "water_free_kg": 154,
+     "water_total_kg": 180,
+     "w_c": null,
+     "agg_20mm_kg": 425,
+     "agg_14mm_kg": 625,
+     "natural_sand_kg": 730,
+     "crushed_sand_kg": 0,
+     "admixtures": [
+      {
+       "name": "Sikament RB 859",
+       "kg": "10±2"
+      }
+     ],
+     "total_kg": 2354,
+     "density_kg_m3": 2354,
+     "qc_manager": null,
+     "flags": []
+    },
+    {
+     "name": "C45/430 OPC",
+     "file": "C45-430-OPC.pdf",
+     "original_filename": "C45-430-OPC.pdf",
+     "mix_code": null,
+     "date": null,
+     "date_as_written": null,
+     "project": "Construction Works for the basement",
+     "client": "JV of CCC & Rowad",
+     "consultant": "Hill International",
+     "location": "Ras Elhekma - Wadi Yam",
+     "batch_plant": null,
+     "mix_reference": "GCC/EGY/QCD/MD4/000",
+     "grade_kg_cm2": 450,
+     "application": "G3 Above Ground",
+     "slump": "17.5±2.5 cm",
+     "cement_type": "OPC",
+     "cement_kg": 430,
+     "silica_fume_kg": 0,
+     "water_free_kg": 158,
+     "water_total_kg": 184,
+     "w_c": null,
+     "agg_20mm_kg": 425,
+     "agg_14mm_kg": 625,
+     "natural_sand_kg": 727,
+     "crushed_sand_kg": 0,
+     "admixtures": [
+      {
+       "name": "Sika 859",
+       "kg": "10±2"
+      }
+     ],
+     "total_kg": 2365,
+     "density_kg_m3": 2365,
+     "qc_manager": null,
+     "flags": [],
+     "file_original": "C45-430 OPC.pdf"
+    },
+    {
+     "name": "450/380 OPC + 30 m.s / Corrosion inhibitor /WP",
+     "file": "RAS - DP02 mix C45-380opc +30ms.pdf",
+     "original_filename": "RAS - DP02 mix C45-380opc +30ms.pdf",
+     "mix_code": null,
+     "date": null,
+     "date_as_written": null,
+     "project": "MODON Ras El Hikma",
+     "client": "JV OF CCC & Rowad",
+     "consultant": "Hill international",
+     "location": "Ras El Hikma Wadi Yam",
+     "batch_plant": null,
+     "mix_reference": "GCC/EGY/QCD/MD4/000",
+     "grade_kg_cm2": 450,
+     "application": "R.C",
+     "slump": "200±25 mm",
+     "cement_type": "OPC",
+     "cement_kg": 380,
+     "silica_fume_kg": 30,
+     "water_free_kg": 142,
+     "water_total_kg": 168,
+     "w_c": null,
+     "agg_20mm_kg": 580,
+     "agg_14mm_kg": 490,
+     "natural_sand_kg": 770,
+     "crushed_sand_kg": 0,
+     "admixtures": [
+      {
+       "name": "Optima EG 335 / Sikament RB 859",
+       "kg": "12±2"
+      },
+      {
+       "name": "CorroCrete / FerroGard CI 222",
+       "kg": "5"
+      },
+      {
+       "name": "Fuge E 335 / Sika Control 1200 WT",
+       "kg": "5"
+      }
+     ],
+     "total_kg": null,
+     "density_kg_m3": 2440,
+     "qc_manager": null,
+     "flags": [
+      "Cement is 380 OPC plus 30 kg silica fume, so the binder is 410 kg.",
+      "Admixture lines are written as two brands each (CHRYSO or Sika equivalent)."
+     ]
+    },
+    {
+     "name": "C45/440 CEM III / Corrosion inhibitor /WP",
+     "file": "RAS - DP02 mix C45-440 - Small Aggregate Size.pdf",
+     "original_filename": "RAS - DP02 mix C45-440 - Small Aggregate Size.pdf",
+     "mix_code": null,
+     "date": null,
+     "date_as_written": null,
+     "project": "Construction works for the basement (AREA 2)",
+     "client": "JV of CCC & Rowad",
+     "consultant": "TBA",
+     "location": "Wadi Yemm - Ras El Hekma",
+     "batch_plant": null,
+     "mix_reference": "GCC/EGY/QCD/MD4/000",
+     "grade_kg_cm2": 450,
+     "application": "R.C",
+     "slump": "200±25 mm",
+     "cement_type": "CEM III",
+     "cement_kg": 440,
+     "silica_fume_kg": 0,
+     "water_free_kg": 154,
+     "water_total_kg": 179,
+     "w_c": null,
+     "agg_20mm_kg": 0,
+     "agg_14mm_kg": 1050,
+     "natural_sand_kg": 740,
+     "crushed_sand_kg": 0,
+     "admixtures": [
+      {
+       "name": "Optima EG 335 / Sikament RB 859",
+       "kg": "8±2"
+      },
+      {
+       "name": "CorroCrete / FerroGard CI 222",
+       "kg": "5"
+      },
+      {
+       "name": "Fuge E 335 / Sika Control 1200 WT",
+       "kg": "5"
+      }
+     ],
+     "total_kg": null,
+     "density_kg_m3": 2431,
+     "qc_manager": null,
+     "flags": [
+      "Small-aggregate design: 20 mm is 0 kg, all coarse is 14 mm at 1050 kg."
+     ]
+    }
+   ],
+   "count": 7
+  },
+  {
+   "station": "Uni Mix",
+   "station_name_on_document": "UNIMIX - United Cement Group (letterhead)",
+   "notes": "Dates are dd/mm/yyyy. Batch Plant is printed only on the DP02 designs (MODON BP).",
+   "mixes": [
+    {
+     "name": "C250-310-CEMIII-SOG",
+     "file": "C250-310-CEMII-S.O.G (1).pdf",
+     "original_filename": "C250-310-CEMII-S.O.G (1).pdf",
+     "mix_code": "C250-310-CEMIII-SOG",
+     "date": "2026-10-03",
+     "date_as_written": "3/10/2026",
+     "project": "Ras El Hekma - Wadi Yemm - DP02",
+     "client": "ALRWAD",
+     "consultant": "ECG-HILL",
+     "location": null,
+     "batch_plant": null,
+     "mix_reference": null,
+     "grade_kg_cm2": 250,
+     "application": "Structure Concrete",
+     "slump": "200±25 mm",
+     "cement_type": "CEM III/A",
+     "cement_kg": 310,
+     "silica_fume_kg": 0,
+     "water_free_kg": 139,
+     "water_total_kg": 167,
+     "w_c": 0.45,
+     "agg_20mm_kg": 615,
+     "agg_14mm_kg": 504,
+     "natural_sand_kg": 815,
+     "crushed_sand_kg": 0,
+     "admixtures": [
+      {
+       "name": "MAPEFLUID N370 / SIKA859",
+       "kg": "8"
+      }
+     ],
+     "total_kg": 2419,
+     "density_kg_m3": null,
+     "qc_manager": null,
+     "flags": [
+      "File name said CEMII, the design says CEMIII.",
+      "Same design, number for number, as the Green Mix 250/310 CEM III."
+     ],
+     "file_original": "C250-310 CEM III S.O.G.pdf"
+    },
+    {
+     "name": "C450/425/CEMIII/WP/Corrosion Inhibitor",
+     "file": "C400-425-cem3-wp-ci222.pdf",
+     "original_filename": "C400-425-cem3-wp-ci222.pdf",
+     "mix_code": null,
+     "date": "2026-11-01",
+     "date_as_written": "01/11/2026",
+     "project": "DP 2",
+     "client": "JV OF CCC & ROWAD",
+     "consultant": null,
+     "location": null,
+     "batch_plant": "MODON BP",
+     "mix_reference": null,
+     "grade_kg_cm2": 450,
+     "application": "Structure concrete",
+     "slump": "200±25 mm",
+     "cement_type": "CEM III/A",
+     "cement_kg": 425,
+     "silica_fume_kg": 0,
+     "water_free_kg": 136,
+     "water_total_kg": 163,
+     "w_c": 0.32,
+     "agg_20mm_kg": 585,
+     "agg_14mm_kg": 487,
+     "natural_sand_kg": 700,
+     "crushed_sand_kg": 0,
+     "admixtures": [
+      {
+       "name": "Sikament RB 859",
+       "kg": "12"
+      },
+      {
+       "name": "Sika Control 1200 WT",
+       "kg": "5"
+      },
+      {
+       "name": "SIKA Ferrogard CI 222",
+       "kg": "5"
+      }
+     ],
+     "total_kg": 2372,
+     "density_kg_m3": null,
+     "qc_manager": null,
+     "flags": [
+      "File name said C400-425, the design is C450/425.",
+      "Same base design as the scanned C450/425/CEMIII of the same date, plus WP and CI 222."
+     ],
+     "file_original": "C450-425 CEM III WP CI222.pdf"
+    },
+    {
+     "name": "C450/425/CEMIII",
+     "file": "C450-425cem3.pdf",
+     "original_filename": "C450-425cem3.pdf",
+     "mix_code": null,
+     "date": "2026-11-01",
+     "date_as_written": "01/11/2026",
+     "project": "DP 2",
+     "client": "JV OF CCC & ROWAD",
+     "consultant": null,
+     "location": null,
+     "batch_plant": "MODON BP",
+     "mix_reference": null,
+     "grade_kg_cm2": 450,
+     "application": "Structure concrete",
+     "slump": "200±25 mm",
+     "cement_type": "CEM III/A",
+     "cement_kg": 425,
+     "silica_fume_kg": 0,
+     "water_free_kg": 136,
+     "water_total_kg": 163,
+     "w_c": 0.32,
+     "agg_20mm_kg": 585,
+     "agg_14mm_kg": 487,
+     "natural_sand_kg": 700,
+     "crushed_sand_kg": 0,
+     "admixtures": [
+      {
+       "name": "Sikament RB 859",
+       "kg": "12"
+      }
+     ],
+     "total_kg": 2372,
+     "density_kg_m3": null,
+     "qc_manager": null,
+     "flags": [
+      "Scanned image PDF, no text layer; read from the page image.",
+      "Base design of the C450/425 WP+CI mix of the same date."
+     ],
+     "file_original": "C450-425 CEM III.pdf"
+    },
+    {
+     "name": "C450-440-CEMIII- WP-CI-SCREED",
+     "file": "C450-440-CEMIII - TITAN-MAPI.pdf",
+     "original_filename": "C450-440-CEMIII - TITAN-MAPI.pdf",
+     "mix_code": null,
+     "date": "2026-10-03",
+     "date_as_written": "3/10/2026",
+     "project": "Ras El Hekma - Wadi Yemm - DP02",
+     "client": "JV-CCC-ALRWAD",
+     "consultant": "ECG-HILL",
+     "location": null,
+     "batch_plant": null,
+     "mix_reference": null,
+     "grade_kg_cm2": 450,
+     "application": "Structure Concrete",
+     "slump": "200±25 mm",
+     "cement_type": "CEM III",
+     "cement_kg": 440,
+     "silica_fume_kg": 0,
+     "water_free_kg": 163,
+     "water_total_kg": 186,
+     "w_c": 0.37,
+     "agg_20mm_kg": 0,
+     "agg_14mm_kg": 988,
+     "natural_sand_kg": 755,
+     "crushed_sand_kg": 0,
+     "admixtures": [
+      {
+       "name": "MAPI N370",
+       "kg": "12"
+      },
+      {
+       "name": "IDROCRETE KR",
+       "kg": "5"
+      },
+      {
+       "name": "MAPIESHIELD CI220",
+       "kg": "5"
+      }
+     ],
+     "total_kg": 2391,
+     "density_kg_m3": null,
+     "qc_manager": null,
+     "flags": [
+      "Name says SCREED, the application line says Structure Concrete.",
+      "20 mm aggregate 0 kg, 14 mm 988 kg - as issued."
+     ],
+     "file_original": "C450-440 CEM III WP CI SCREED.pdf"
+    },
+    {
+     "name": "C450-440-CEMIII",
+     "file": "C450-440-CEMIII.pdf",
+     "original_filename": "C450-440-CEMIII.pdf",
+     "mix_code": null,
+     "date": "2026-06-13",
+     "date_as_written": "13/6/2026",
+     "project": "MODON",
+     "client": "JV-CCC-ALRWAD",
+     "consultant": "SHAKER - ECG",
+     "location": null,
+     "batch_plant": null,
+     "mix_reference": null,
+     "grade_kg_cm2": 450,
+     "application": "Structure Concrete",
+     "slump": "200±25 mm",
+     "cement_type": "CEM III",
+     "cement_kg": 440,
+     "silica_fume_kg": 0,
+     "water_free_kg": 154,
+     "water_total_kg": 181,
+     "w_c": 0.35,
+     "agg_20mm_kg": 484,
+     "agg_14mm_kg": 519,
+     "natural_sand_kg": 721,
+     "crushed_sand_kg": 0,
+     "admixtures": [
+      {
+       "name": "MasterRehbuild 859",
+       "kg": "11"
+      }
+     ],
+     "total_kg": 2356,
+     "density_kg_m3": null,
+     "qc_manager": null,
+     "flags": [
+      "June design; the other Uni Mix C450-440 is October with a different aggregate split (0/988/755)."
+     ],
+     "file_original": "C450-440 CEM III.pdf"
+    },
+    {
+     "name": "C450/450/OPC",
+     "file": "C450-450-OPC-DP02_261125_133859.pdf",
+     "original_filename": "C450-450-OPC-DP02_261125_133859.pdf",
+     "mix_code": null,
+     "date": "2026-10-01",
+     "date_as_written": "01/10/2026",
+     "project": "DP02",
+     "client": "JV OF CCC & ROWAD",
+     "consultant": "SHAKER",
+     "location": null,
+     "batch_plant": "MODON BP",
+     "mix_reference": null,
+     "grade_kg_cm2": 450,
+     "application": "Structure concrete",
+     "slump": "200±20 mm",
+     "cement_type": "OPC",
+     "cement_kg": 450,
+     "silica_fume_kg": 0,
+     "water_free_kg": 153,
+     "water_total_kg": 179,
+     "w_c": 0.34,
+     "agg_20mm_kg": 466,
+     "agg_14mm_kg": 570,
+     "natural_sand_kg": 690,
+     "crushed_sand_kg": 0,
+     "admixtures": [
+      {
+       "name": "Sikament RB 859",
+       "kg": "12"
+      }
+     ],
+     "total_kg": 2367,
+     "density_kg_m3": null,
+     "qc_manager": null,
+     "flags": [],
+     "file_original": "C450-450-OPC-DP02.pdf"
+    }
+   ],
+   "count": 6
+  },
+  {
+   "station": "Quicrete",
+   "station_name_on_document": "Quicrete Readymix Concrete (printed header, ACI 211.1-91)",
+   "notes": "Signed by QC Manager Eng. Ahmed Khattab. Slump range at site 200±30 mm, 3 hrs workability.",
+   "mixes": [
+    {
+     "name": "C-45 CEM III - 1",
+     "file": "CCC&Rowad Modon C45 CEM III-1.pdf",
+     "original_filename": "CCC&Rowad Modon C45 CEM III-1.pdf",
+     "mix_code": "C-45 CEM III",
+     "date": "2026-12-03",
+     "date_as_written": "03 Dec 2026",
+     "project": "Wadi Yemm / Modon",
+     "client": "JV CCC & Rowad",
+     "consultant": null,
+     "location": null,
+     "batch_plant": null,
+     "mix_reference": null,
+     "grade_kg_cm2": 450,
+     "application": "Cube C-45",
+     "slump": "200±30 mm",
+     "cement_type": "CEM III",
+     "cement_kg": 440,
+     "silica_fume_kg": 0,
+     "water_free_kg": 154,
+     "water_total_kg": 174,
+     "w_c": 0.35,
+     "agg_20mm_kg": 535,
+     "agg_14mm_kg": 535,
+     "natural_sand_kg": 710,
+     "crushed_sand_kg": 0,
+     "admixtures": [
+      {
+       "name": "Sika RB 859",
+       "kg": "8"
+      },
+      {
+       "name": "Sika CL222 corrosion inhibitor",
+       "kg": "5"
+      },
+      {
+       "name": "Sika 1200 WT waterproof",
+       "kg": "5"
+      }
+     ],
+     "total_kg": null,
+     "density_kg_m3": 2412,
+     "qc_manager": "Eng. Ahmed Khattab",
+     "flags": [
+      "Coarse aggregate printed as Dolomite Size I 535 kg + Size II 535 kg; the split between 20 mm and 14 mm is not stated."
+     ]
+    },
+    {
+     "name": "C-45 CEM III - 2",
+     "file": "CCC&Rowad Modon C45 CEM III-2.pdf",
+     "original_filename": "CCC&Rowad Modon C45 CEM III-2.pdf",
+     "mix_code": "C-45 CEM III",
+     "date": "2026-12-03",
+     "date_as_written": "03 Dec 2026",
+     "project": "Wadi Yemm / Modon",
+     "client": "JV CCC & Rowad",
+     "consultant": null,
+     "location": null,
+     "batch_plant": null,
+     "mix_reference": null,
+     "grade_kg_cm2": 450,
+     "application": "Cube C-45",
+     "slump": "200±30 mm",
+     "cement_type": "CEM III",
+     "cement_kg": 440,
+     "silica_fume_kg": 0,
+     "water_free_kg": 158,
+     "water_total_kg": 179,
+     "w_c": 0.36,
+     "agg_20mm_kg": 535,
+     "agg_14mm_kg": 535,
+     "natural_sand_kg": 710,
+     "crushed_sand_kg": 0,
+     "admixtures": [
+      {
+       "name": "Sika RB 859",
+       "kg": "8"
+      }
+     ],
+     "total_kg": null,
+     "density_kg_m3": 2407,
+     "qc_manager": "Eng. Ahmed Khattab",
+     "flags": [
+      "Same day and same aggregates as C-45 CEM III - 1, without corrosion inhibitor or waterproof, with more water (158 against 154)."
+     ]
+    },
+    {
+     "name": "C-45 OPC 420 G3",
+     "file": "CCC&Rowad Modon C45-420 OPC G3.pdf",
+     "original_filename": "CCC&Rowad Modon C45-420 OPC G3.pdf",
+     "mix_code": "C-45 OPC",
+     "date": "2026-12-20",
+     "date_as_written": "20 Dec 2026",
+     "project": "Wadi Yemm / Modon",
+     "client": "JV CCC & Rowad",
+     "consultant": null,
+     "location": null,
+     "batch_plant": null,
+     "mix_reference": null,
+     "grade_kg_cm2": 450,
+     "application": "Cube C-45 / G3",
+     "slump": "200±30 mm",
+     "cement_type": "OPC",
+     "cement_kg": 420,
+     "silica_fume_kg": 0,
+     "water_free_kg": 147,
+     "water_total_kg": 168,
+     "w_c": 0.35,
+     "agg_20mm_kg": 550,
+     "agg_14mm_kg": 550,
+     "natural_sand_kg": 725,
+     "crushed_sand_kg": 0,
+     "admixtures": [
+      {
+       "name": "Sika RB 859",
+       "kg": "9"
+      }
+     ],
+     "total_kg": null,
+     "density_kg_m3": 2422,
+     "qc_manager": "Eng. Ahmed Khattab",
+     "flags": []
+    }
+   ],
+   "count": 3
+  },
+  {
+   "station": "Makawy (المكاوي)",
+   "station_name_on_document": "المحاوي ليبيا والتنمية (letterhead, Arabic) + house logo",
+   "notes": "Designs by ACI 211, QC Manager Eng. Mohamed Salah. Project WADI YEMM (D2), Consultant TBA. The station name is only in the letterhead logo, it is not printed in the design body.",
+   "mixes": [
+    {
+     "name": "B1",
+     "file": "Mix_Design-B1.pdf",
+     "original_filename": "Mix_Design-B1.pdf",
+     "mix_code": "B1",
+     "date": "2026-08-11",
+     "date_as_written": "11/08/2026",
+     "project": "WADI YEMM (D2)",
+     "client": "JV OF CCC&ROWAD",
+     "consultant": "TBA",
+     "location": null,
+     "batch_plant": null,
+     "mix_reference": null,
+     "grade_kg_cm2": 200,
+     "application": null,
+     "slump": "210±30 mm",
+     "cement_type": "CEM III",
+     "cement_kg": 260,
+     "silica_fume_kg": 0,
+     "water_free_kg": 140,
+     "water_total_kg": 166,
+     "w_c": 0.54,
+     "agg_20mm_kg": 650,
+     "agg_14mm_kg": 531,
+     "natural_sand_kg": 805,
+     "crushed_sand_kg": 0,
+     "admixtures": [
+      {
+       "name": "CHRYCO EG 335",
+       "kg": "7±2"
+      }
+     ],
+     "total_kg": null,
+     "density_kg_m3": null,
+     "qc_manager": "Eng. Mohamed Salah",
+     "flags": [
+      "This is the CHRYSO version. A second B1 file (Sika version) was still missing when this archive was built."
+     ]
+    },
+    {
+     "name": "B1 - Sika",
+     "file": "Mix_Design-B1..pdf",
+     "original_filename": "Mix_Design-B1..pdf",
+     "mix_code": "B1",
+     "date": "2026-08-11",
+     "date_as_written": "11/08/2026",
+     "project": "WADI YEMM (D2)",
+     "client": "JV OF CCC&ROWAD",
+     "consultant": "TBA",
+     "location": null,
+     "batch_plant": null,
+     "mix_reference": null,
+     "grade_kg_cm2": 200,
+     "application": null,
+     "slump": "210±30 mm",
+     "cement_type": "CEM III",
+     "cement_kg": 260,
+     "silica_fume_kg": 0,
+     "water_free_kg": 140,
+     "water_total_kg": 165,
+     "w_c": 0.54,
+     "agg_20mm_kg": 590,
+     "agg_14mm_kg": 530,
+     "natural_sand_kg": 820,
+     "crushed_sand_kg": 0,
+     "admixtures": [
+      {
+       "name": "Sika RB 859",
+       "kg": "6±2"
+      }
+     ],
+     "total_kg": null,
+     "density_kg_m3": null,
+     "qc_manager": "Eng. Mohamed Salah",
+     "flags": [
+      "Second B1 design, Sika version. Same grade and date as the CHRYSO B1 but different aggregates (590/530 against 650/531), sand (820 against 805) and admixture (Sika RB 859 6±2 against CHRYCO EG 335 7±2).",
+      "Inside this file the weight line says Sika RB 859 6±2 kg while the volume line says 7±2 L."
+     ],
+     "file_original": "Mix_Design-B1 Sika.pdf"
+    },
+    {
+     "name": "G1 - Sika",
+     "file": "Mix_Design-G1- Sika.pdf",
+     "original_filename": "Mix_Design-G1- Sika.pdf",
+     "mix_code": "G1",
+     "date": "2026-08-11",
+     "date_as_written": "11/08/2026",
+     "project": "WADI YEMM (D2)",
+     "client": "JV OF CCC&ROWAD",
+     "consultant": "TBA",
+     "location": null,
+     "batch_plant": null,
+     "mix_reference": null,
+     "grade_kg_cm2": 450,
+     "application": null,
+     "slump": "210±30 mm",
+     "cement_type": "CEM III",
+     "cement_kg": 440,
+     "silica_fume_kg": 0,
+     "water_free_kg": 142,
+     "water_total_kg": 165,
+     "w_c": 0.32,
+     "agg_20mm_kg": 592,
+     "agg_14mm_kg": 442,
+     "natural_sand_kg": 731,
+     "crushed_sand_kg": 0,
+     "admixtures": [
+      {
+       "name": "Sika RB 859",
+       "kg": "9±2"
+      },
+      {
+       "name": "FerroGard CI 222",
+       "kg": "5"
+      },
+      {
+       "name": "Sika Control WT 1200",
+       "kg": "5"
+      }
+     ],
+     "total_kg": null,
+     "density_kg_m3": null,
+     "qc_manager": "Eng. Mohamed Salah",
+     "flags": [
+      "Same aggregates and water as the Green Mix 450/440 CEM III (CI 222)(WP) design, different admixture dosages."
+     ],
+     "file_original": "Mix_Design-G1 Sika.pdf"
+    },
+    {
+     "name": "G1",
+     "file": "Mix_Design-G1.pdf",
+     "original_filename": "Mix_Design-G1.pdf",
+     "mix_code": "G1",
+     "date": "2026-08-11",
+     "date_as_written": "11/08/2026",
+     "project": "WADI YEMM (D2)",
+     "client": "JV OF CCC&ROWAD",
+     "consultant": "TBA",
+     "location": null,
+     "batch_plant": null,
+     "mix_reference": null,
+     "grade_kg_cm2": 450,
+     "application": null,
+     "slump": "210±30 mm",
+     "cement_type": "CEM III",
+     "cement_kg": 440,
+     "silica_fume_kg": 0,
+     "water_free_kg": 145,
+     "water_total_kg": 168,
+     "w_c": 0.33,
+     "agg_20mm_kg": 555,
+     "agg_14mm_kg": 460,
+     "natural_sand_kg": 770,
+     "crushed_sand_kg": 0,
+     "admixtures": [
+      {
+       "name": "CHRYCO corrocrete",
+       "kg": "3.5"
+      },
+      {
+       "name": "CHRYCOFugo EG 335",
+       "kg": "4.5"
+      },
+      {
+       "name": "CHRYCO EG 335",
+       "kg": "9±2"
+      }
+     ],
+     "total_kg": null,
+     "density_kg_m3": null,
+     "qc_manager": "Eng. Mohamed Salah",
+     "flags": [
+      "Same aggregates and water as G2; G1 carries the corrosion inhibitor and waterproof, G2 does not."
+     ]
+    },
+    {
+     "name": "G2 - Sika",
+     "file": "Mix_Design-G2 - Sika.pdf",
+     "original_filename": "Mix_Design-G2 - Sika.pdf",
+     "mix_code": "G2",
+     "date": "2026-08-11",
+     "date_as_written": "11/08/2026",
+     "project": "WADI YEMM (D2)",
+     "client": "JV OF CCC&ROWAD",
+     "consultant": "TBA",
+     "location": null,
+     "batch_plant": null,
+     "mix_reference": null,
+     "grade_kg_cm2": 450,
+     "application": null,
+     "slump": "210±30 mm",
+     "cement_type": "CEM III",
+     "cement_kg": 440,
+     "silica_fume_kg": 0,
+     "water_free_kg": 145,
+     "water_total_kg": 168,
+     "w_c": 0.33,
+     "agg_20mm_kg": 555,
+     "agg_14mm_kg": 460,
+     "natural_sand_kg": 770,
+     "crushed_sand_kg": 0,
+     "admixtures": [
+      {
+       "name": "Sika RB 859",
+       "kg": "9±2"
+      }
+     ],
+     "total_kg": null,
+     "density_kg_m3": null,
+     "qc_manager": "Eng. Mohamed Salah",
+     "flags": [],
+     "file_original": "Mix_Design-G2 Sika.pdf"
+    },
+    {
+     "name": "G2",
+     "file": "Mix_Design-G2.pdf",
+     "original_filename": "Mix_Design-G2.pdf",
+     "mix_code": "G2",
+     "date": "2026-08-11",
+     "date_as_written": "11/08/2026",
+     "project": "WADI YEMM (D2)",
+     "client": "JV OF CCC&ROWAD",
+     "consultant": "TBA",
+     "location": null,
+     "batch_plant": null,
+     "mix_reference": null,
+     "grade_kg_cm2": 450,
+     "application": null,
+     "slump": "210±30 mm",
+     "cement_type": "CEM III",
+     "cement_kg": 440,
+     "silica_fume_kg": 0,
+     "water_free_kg": 145,
+     "water_total_kg": 168,
+     "w_c": 0.33,
+     "agg_20mm_kg": 555,
+     "agg_14mm_kg": 460,
+     "natural_sand_kg": 770,
+     "crushed_sand_kg": 0,
+     "admixtures": [
+      {
+       "name": "CHRYCO EG 335",
+       "kg": "9±2"
+      }
+     ],
+     "total_kg": null,
+     "density_kg_m3": null,
+     "qc_manager": "Eng. Mohamed Salah",
+     "flags": [
+      "Identical to G2 - Sika in every quantity; only the superplasticiser brand differs (CHRYSO against Sika, same 9±2 kg)."
+     ]
+    }
+   ],
+   "count": 6
+  },
+  {
+   "station": "Reliance",
+   "station_name_on_document": "Reliance (letterhead) - designs reference Q.C.F12 issue 2",
+   "notes": "QC Manager Eng. Mahmoud Watany. Slump 180±20 mm, ECP 203-2020.",
+   "mixes": [
+    {
+     "name": "C45CC420 CEM I",
+     "file": "Wadi Yemm - Ras Al Hikma - JV CCC & Rowad c45 cem I 420&430.pdf",
+     "original_filename": "Wadi Yemm - Ras Al Hikma - JV CCC & Rowad c45 cem I 420&430.pdf",
+     "mix_code": "C45CC420 CEM I",
+     "date": "2026-11-22",
+     "date_as_written": "22/11/2026",
+     "project": "Wadi Yemm - Ras Al Hikma",
+     "client": "JV CCC & Rowad",
+     "consultant": null,
+     "location": null,
+     "batch_plant": null,
+     "mix_reference": null,
+     "grade_kg_cm2": 450,
+     "application": null,
+     "slump": "180±20 mm",
+     "cement_type": "CEM I",
+     "cement_kg": 420,
+     "silica_fume_kg": 0,
+     "water_free_kg": 150,
+     "water_total_kg": 170,
+     "w_c": 0.36,
+     "agg_20mm_kg": 640,
+     "agg_14mm_kg": 480,
+     "natural_sand_kg": 690,
+     "crushed_sand_kg": 0,
+     "admixtures": [
+      {
+       "name": "RB 859 or Sika Plast 2008",
+       "kg": "8±3"
+      }
+     ],
+     "total_kg": 2400,
+     "density_kg_m3": null,
+     "qc_manager": "Eng. Mahmoud Watany",
+     "flags": [
+      "One file holds two designs (C45CC420 and C45CC430), one per page."
+     ]
+    },
+    {
+     "name": "C45CC430 CEM I",
+     "file": "Wadi Yemm - Ras Al Hikma - JV CCC & Rowad c45 cem I 420&430.pdf",
+     "original_filename": "Wadi Yemm - Ras Al Hikma - JV CCC & Rowad c45 cem I 420&430.pdf",
+     "mix_code": "C45CC430 CEM I",
+     "date": "2026-11-22",
+     "date_as_written": "22/11/2026",
+     "project": "Wadi Yemm - Ras El Hikma",
+     "client": "JV CCC & Rowad",
+     "consultant": null,
+     "location": null,
+     "batch_plant": null,
+     "mix_reference": null,
+     "grade_kg_cm2": 450,
+     "application": null,
+     "slump": "180±20 mm",
+     "cement_type": "CEM I",
+     "cement_kg": 430,
+     "silica_fume_kg": 0,
+     "water_free_kg": 150,
+     "water_total_kg": 170,
+     "w_c": 0.35,
+     "agg_20mm_kg": 640,
+     "agg_14mm_kg": 480,
+     "natural_sand_kg": 690,
+     "crushed_sand_kg": 0,
+     "admixtures": [
+      {
+       "name": "RB 859 or Sika Plast 2008",
+       "kg": "8±3"
+      }
+     ],
+     "total_kg": 2410,
+     "density_kg_m3": null,
+     "qc_manager": "Eng. Mahmoud Watany",
+     "flags": [
+      "Second design in the same file as C45CC420."
+     ]
+    },
+    {
+     "name": "C45CC430 CEM III - CEM I",
+     "file": "Wadi Yemm - Ras Al Hikma - JV CCC & Rowad c45 cemiii & cemii.pdf",
+     "original_filename": "Wadi Yemm - Ras Al Hikma - JV CCC & Rowad c45 cemiii & cemii.pdf",
+     "mix_code": "C45CC430 CEM III - CEM I",
+     "date": "2026-11-11",
+     "date_as_written": "11/11/2026",
+     "project": "Wadi Yemm - Ras Al Hikma",
+     "client": "JV CCC & Rowad",
+     "consultant": null,
+     "location": null,
+     "batch_plant": null,
+     "mix_reference": null,
+     "grade_kg_cm2": 450,
+     "application": null,
+     "slump": "180±20 mm",
+     "cement_type": "CEM III 345 + CEM I 85",
+     "cement_kg": 430,
+     "silica_fume_kg": 0,
+     "water_free_kg": 152,
+     "water_total_kg": 179,
+     "w_c": 0.35,
+     "agg_20mm_kg": 540,
+     "agg_14mm_kg": 570,
+     "natural_sand_kg": 720,
+     "crushed_sand_kg": 0,
+     "admixtures": [
+      {
+       "name": "RB 859 or Sika Plast 2008",
+       "kg": "7±2"
+      },
+      {
+       "name": "FerroGard 222 corrosion inhibitor",
+       "kg": "5"
+      },
+      {
+       "name": "Sika Control 1200 WT",
+       "kg": "5"
+      }
+     ],
+     "total_kg": 2449,
+     "density_kg_m3": null,
+     "qc_manager": "Eng. Mahmoud Watany",
+     "flags": []
+    },
+    {
+     "name": "C45CC410 CEM III - CEM I",
+     "file": "Wadi Yemm - Ras Al Hikma - JV CCC & Rowad c45 cemiii & cemii410 (1).pdf",
+     "original_filename": "Wadi Yemm - Ras Al Hikma - JV CCC & Rowad c45 cemiii & cemii410 (1).pdf",
+     "mix_code": "C45CC410 CEM III - CEM I",
+     "date": "2026-12-15",
+     "date_as_written": "15/12/2026",
+     "project": "Wadi Yemm - Ras Al Hikma",
+     "client": "JV CCC & Rowad",
+     "consultant": null,
+     "location": null,
+     "batch_plant": null,
+     "mix_reference": null,
+     "grade_kg_cm2": 450,
+     "application": null,
+     "slump": "180±20 mm",
+     "cement_type": "CEM III 295 + CEM I 115",
+     "cement_kg": 410,
+     "silica_fume_kg": 0,
+     "water_free_kg": 150,
+     "water_total_kg": 175,
+     "w_c": 0.37,
+     "agg_20mm_kg": 590,
+     "agg_14mm_kg": 510,
+     "natural_sand_kg": 700,
+     "crushed_sand_kg": 0,
+     "admixtures": [
+      {
+       "name": "RB 859 or Sika Plast 2008",
+       "kg": "7±3"
+      },
+      {
+       "name": "FerroGard 222 corrosion inhibitor",
+       "kg": "5"
+      },
+      {
+       "name": "Sika Control 1200 WT",
+       "kg": "5"
+      }
+     ],
+     "total_kg": 2395,
+     "density_kg_m3": null,
+     "qc_manager": "Eng. Mahmoud Watany",
+     "flags": []
+    },
+    {
+     "name": "C45CC430 CEM III - CEM I (25/11)",
+     "file": "Wadi Yemm - Ras Al Hikma - JV CCC & Rowad c45 cemiii & cemii430.pdf",
+     "original_filename": "Wadi Yemm - Ras Al Hikma - JV CCC & Rowad c45 cemiii & cemii430.pdf",
+     "mix_code": "C45CC430 CEM III - CEM I",
+     "date": "2026-11-25",
+     "date_as_written": "25/11/2026",
+     "project": "Wadi Yemm - Ras Al Hikma",
+     "client": "JV CCC & Rowad",
+     "consultant": null,
+     "location": null,
+     "batch_plant": null,
+     "mix_reference": null,
+     "grade_kg_cm2": 450,
+     "application": null,
+     "slump": "180±20 mm",
+     "cement_type": "CEM III 310 + CEM I 120",
+     "cement_kg": 430,
+     "silica_fume_kg": 0,
+     "water_free_kg": 155,
+     "water_total_kg": 180,
+     "w_c": 0.36,
+     "agg_20mm_kg": 580,
+     "agg_14mm_kg": 510,
+     "natural_sand_kg": 700,
+     "crushed_sand_kg": 0,
+     "admixtures": [
+      {
+       "name": "RB 859 or Sika Plast 2008",
+       "kg": "7±3"
+      },
+      {
+       "name": "FerroGard 222 corrosion inhibitor",
+       "kg": "5"
+      },
+      {
+       "name": "Sika Control 1200 WT",
+       "kg": "5"
+      }
+     ],
+     "total_kg": 2410,
+     "density_kg_m3": null,
+     "qc_manager": "Eng. Mahmoud Watany",
+     "flags": [
+      "Same code as the 11/11 CEM III-CEM I design but different cement split and aggregates; two designs, not a duplicate."
+     ]
+    },
+    {
+     "name": "C45CC440 CEM III - waterproof - Corrosion Inhibitor - Screed",
+     "file": "Wadi Yemm - Ras Al Hikma - JV CCC & Rowad c45 Screed.pdf",
+     "original_filename": "Wadi Yemm - Ras Al Hikma - JV CCC & Rowad c45 Screed.pdf",
+     "mix_code": "C45CC440",
+     "date": "2026-09-16",
+     "date_as_written": "16/9/2026",
+     "project": "Wadi Yemm - Ras Al Hikma",
+     "client": "JV CCC & Rowad",
+     "consultant": null,
+     "location": null,
+     "batch_plant": null,
+     "mix_reference": null,
+     "grade_kg_cm2": 450,
+     "application": "Screed",
+     "slump": "180±20 mm",
+     "cement_type": "CEM III",
+     "cement_kg": 440,
+     "silica_fume_kg": 0,
+     "water_free_kg": 154,
+     "water_total_kg": 179,
+     "w_c": 0.35,
+     "agg_20mm_kg": 0,
+     "agg_14mm_kg": 1050,
+     "natural_sand_kg": 740,
+     "crushed_sand_kg": 0,
+     "admixtures": [
+      {
+       "name": "RB 859 or Sika Plast 2008",
+       "kg": "7±2"
+      },
+      {
+       "name": "FerroGard 222 corrosion inhibitor",
+       "kg": "5"
+      },
+      {
+       "name": "Sika Control 1200 WT",
+       "kg": "5"
+      }
+     ],
+     "total_kg": 2419,
+     "density_kg_m3": null,
+     "qc_manager": "Eng. Mahmoud Watany",
+     "flags": [
+      "14 mm maximum aggregate, no 20 mm. Close to the Uni Mix C450-440 WP-CI-SCREED (0/988/755, water 163/186)."
+     ]
+    },
+    {
+     "name": "C45CC440 CEM III - waterproof - Corrosion Inhibitor (chryso-1)",
+     "file": "Wadi Yemm - Ras Al Hikma - JV CCC & Rowad chryso-1.pdf",
+     "original_filename": "Wadi Yemm - Ras Al Hikma - JV CCC & Rowad chryso-1.pdf",
+     "mix_code": "C45CC440",
+     "date": "2026-06-21",
+     "date_as_written": "21/6/2026",
+     "project": "Wadi Yemm - Ras Al Hikma",
+     "client": "JV CCC & Rowad",
+     "consultant": null,
+     "location": null,
+     "batch_plant": null,
+     "mix_reference": null,
+     "grade_kg_cm2": 450,
+     "application": null,
+     "slump": "180±20 mm",
+     "cement_type": "CEM III",
+     "cement_kg": 440,
+     "silica_fume_kg": 0,
+     "water_free_kg": 154,
+     "water_total_kg": 179,
+     "w_c": 0.35,
+     "agg_20mm_kg": 442,
+     "agg_14mm_kg": 592,
+     "natural_sand_kg": 730,
+     "crushed_sand_kg": 0,
+     "admixtures": [
+      {
+       "name": "Optima EG335",
+       "kg": "7±2"
+      },
+      {
+       "name": "Corrocrete corrosion inhibitor (Chryso)",
+       "kg": "4"
+      },
+      {
+       "name": "Fuge E335 waterproof",
+       "kg": "5"
+      }
+     ],
+     "total_kg": 2392,
+     "density_kg_m3": null,
+     "qc_manager": "Eng. Mahmoud Watany",
+     "flags": []
+    },
+    {
+     "name": "C20CC270 CEM III",
+     "file": "Wadi Yemm - Ras Al Hikma - JV CCC & Rowad chryso-2.pdf",
+     "original_filename": "Wadi Yemm - Ras Al Hikma - JV CCC & Rowad chryso-2.pdf",
+     "mix_code": "C20CC270 CEM III",
+     "date": "2026-06-21",
+     "date_as_written": "21/6/2026",
+     "project": "Wadi Yemm - Ras Al Hikma",
+     "client": "JV CCC & Rowad",
+     "consultant": null,
+     "location": null,
+     "batch_plant": null,
+     "mix_reference": null,
+     "grade_kg_cm2": 200,
+     "application": null,
+     "slump": "180±20 mm",
+     "cement_type": "CEM III",
+     "cement_kg": 270,
+     "silica_fume_kg": 0,
+     "water_free_kg": 149,
+     "water_total_kg": 176,
+     "w_c": 0.55,
+     "agg_20mm_kg": 498,
+     "agg_14mm_kg": 613,
+     "natural_sand_kg": 802,
+     "crushed_sand_kg": 0,
+     "admixtures": [
+      {
+       "name": "RB 850 / SP 497 / Optima EG335",
+       "kg": "4±2"
+      }
+     ],
+     "total_kg": 2359,
+     "density_kg_m3": null,
+     "qc_manager": "Eng. Mahmoud Watany",
+     "flags": [
+      "Lowest grade in the set: 200 kg/cm2."
+     ]
+    },
+    {
+     "name": "C450CC440 CEM III",
+     "file": "Wadi Yemm - Ras Al Hikma - JV CCC & Rowad chryso-4.pdf",
+     "original_filename": "Wadi Yemm - Ras Al Hikma - JV CCC & Rowad chryso-4.pdf",
+     "mix_code": "C450CC440 CEM III",
+     "date": "2026-06-21",
+     "date_as_written": "21/6/2026",
+     "project": "Wadi Yemm - Ras Al Hikma",
+     "client": "JV CCC & Rowad",
+     "consultant": null,
+     "location": null,
+     "batch_plant": null,
+     "mix_reference": null,
+     "grade_kg_cm2": 450,
+     "application": null,
+     "slump": "180±20 mm",
+     "cement_type": "CEM III",
+     "cement_kg": 440,
+     "silica_fume_kg": 0,
+     "water_free_kg": 154,
+     "water_total_kg": 179,
+     "w_c": 0.35,
+     "agg_20mm_kg": 442,
+     "agg_14mm_kg": 592,
+     "natural_sand_kg": 730,
+     "crushed_sand_kg": 0,
+     "admixtures": [
+      {
+       "name": "RB 850 / SP 497 / Optima EG335",
+       "kg": "7±3"
+      }
+     ],
+     "total_kg": 2383,
+     "density_kg_m3": null,
+     "qc_manager": "Eng. Mahmoud Watany",
+     "flags": [
+      "Aggregates from Al Saff / Attaqa, unlike the other Reliance designs (Watania / Ras El Hekma)."
+     ]
+    }
+   ],
+   "count": 9
+  }
+ ],
+ "total_mixes": 31,
+ "total_files": 30,
+ "files_linked": "2026-12-26: each design checked against its own numbers and bound to the PDF in Mix_Designs_Final.zip"
+}
