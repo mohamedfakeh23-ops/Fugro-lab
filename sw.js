@@ -1,6 +1,8 @@
 /* Keeps the app opening with no internet, and always tries the network first for the app itself,
-   so a new upload shows up on the next open instead of a stale copy. */
-const V = 'mc-v1';
+   so a new upload shows up on the next open instead of a stale copy.
+   v3: the earlier version had a broken "fresh" test (an escaped backslash), so every file was
+   served cache-first and the home-screen icon never picked up a new build. */
+const V = 'mc-v3';
 const CORE = [
     './', './index.html', './app.js', './app.css', './manifest.webmanifest', './mixes.json',
     './favicon-32.png', './icon-192.png', './icon-512.png', './apple-touch-icon.png'
@@ -22,10 +24,12 @@ self.addEventListener('fetch', (e) => {
     const url = new URL(req.url);
     if (url.origin !== self.location.origin) return;   // the relay and anything else goes straight out
 
-    const fresh = /\\.(html|js|css|json|webmanifest)$/.test(url.pathname) || url.pathname.endsWith('/');
+    const isNavigation = req.mode === 'navigate';
+    const fresh = isNavigation || /\.(html|js|css|json|webmanifest)$/.test(url.pathname) || url.pathname.endsWith('/');
     if (fresh) {
+        // network first: a new build lands on the next open, the cache is only the offline fallback
         e.respondWith(
-            fetch(req).then((res) => {
+            fetch(req, { cache: 'no-store' }).then((res) => {
                 const copy = res.clone();
                 caches.open(V).then((c) => c.put(req, copy)).catch(() => undefined);
                 return res;
