@@ -786,7 +786,7 @@ function scPage(rec, pageItems, hasLevel, isLast, pageNo, pageCount, start) {
   const space = PH - 24 - y - 10 - 20;
   const stampOn = !!(isLast && rec.approved && rec.approved.at);
   const reserve = isLast ? 150 + (stampOn ? 118 : 0) : 0;
-  let rowH = Math.min(88, Math.max(16, (space - reserve) / nRows));
+  let rowH = Math.min(140, Math.max(16, (space - reserve) / nRows));
   let boxH = space - nRows * rowH;
   if (isLast && boxH < 90) {
     rowH = Math.max(11, (space - 90) / nRows);
@@ -798,7 +798,7 @@ function scPage(rec, pageItems, hasLevel, isLast, pageNo, pageCount, start) {
       it = items[i],
       cc = it ? scCalc(rec, it) : null;
     const bg = i % 2 === 1 ? SHADE : WHITE;
-    const all = [String(start + i + 1), it ? String(it.level == null ? "" : it.level) : "", cc && cc.wet !== null ? scFmt(cc.wet, 3) : "", it ? scFmt(scNum(it.water), 1) : "", cc && cc.dry !== null ? scFmt(cc.dry, 2) : "", cc && cc.comp !== null ? scFmt(cc.comp, 1) : "", cc && cc.pass !== null ? cc.pass ? "Pass" : "Fail" : ""];
+    const all = [String(start + i + 1), it ? (it.level == null || it.level === "" ? "" : scNum(it.level) !== null ? scFmt(scNum(it.level), 3).replace(/\.?0+$/, "") : String(it.level)) : "", cc && cc.wet !== null ? scFmt(cc.wet, 3) : "", it ? scFmt(scNum(it.water), 1) : "", cc && cc.dry !== null ? scFmt(cc.dry, 2) : "", cc && cc.comp !== null ? scFmt(cc.comp, 1) : "", cc && cc.pass !== null ? cc.pass ? "Pass" : "Fail" : ""];
     const cells = keep.map(k => all[k]).concat([all[6]]);
     let x2 = L;
     cells.forEach((v, k) => {
